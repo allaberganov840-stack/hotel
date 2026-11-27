@@ -1,0 +1,1654 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Baxt mehmon uyi — Uyingizdek issiq, mehmondek aziz</title>
+<meta name="description" content="Baxt mehmon uyi — Toshkent va O‘zbekiston viloyatlarida issiq mehmonxona. Ekonomdan lyuksgacha xonalar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f8f4ef;
+  --bg-elev: #ffffff;
+  --bg-soft: #f1ebe3;
+  --text: #2c2118;
+  --text-soft: #5c4a3a;
+  --muted: #8a7563;
+  --accent: #c0701f;
+  --accent-2: #e9a23b;
+  --accent-soft: rgba(192,112,31,0.12);
+  --border: rgba(44,33,24,0.10);
+  --shadow: 0 10px 40px rgba(44,33,24,0.08);
+  --shadow-lg: 0 20px 60px rgba(44,33,24,0.14);
+  --header-bg: rgba(248,244,239,0.75);
+  --card-bg: #ffffff;
+  --orb: rgba(233,162,59,0.35);
+  --hero-grad: radial-gradient(ellipse 120% 80% at 50% 20%, #5c3d22 0%, #3d2818 35%, #2a1c12 65%, #1a120c 100%);
+  --radius: 16px;
+  --radius-sm: 10px;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: Inter, system-ui, -apple-system, sans-serif;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-t: env(safe-area-inset-top, 0px);
+  --header-h: 72px;
+}
+[data-theme="dark"] {
+  --bg: #1a1410;
+  --bg-elev: #241c16;
+  --bg-soft: #2a211a;
+  --text: #f3ebe3;
+  --text-soft: #d4c4b0;
+  --muted: #a08c78;
+  --accent: #e9a23b;
+  --accent-2: #c0701f;
+  --accent-soft: rgba(233,162,59,0.15);
+  --border: rgba(243,235,227,0.10);
+  --shadow: 0 10px 40px rgba(0,0,0,0.35);
+  --shadow-lg: 0 20px 60px rgba(0,0,0,0.5);
+  --header-bg: rgba(26,20,16,0.78);
+  --card-bg: #241c16;
+  --orb: rgba(192,112,31,0.28);
+  --hero-grad: radial-gradient(ellipse 120% 80% at 50% 15%, #4a321c 0%, #2a1c12 40%, #16100c 70%, #0c0907 100%);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 12px)}
+body{
+  font-family:var(--font-sans);
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.55;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 100% 0%, rgba(233,162,59,0.06) 0%, transparent 50%),
+    radial-gradient(ellipse 60% 40% at 0% 100%, rgba(192,112,31,0.05) 0%, transparent 45%);
+}
+[data-theme="dark"] body{
+  background-image:
+    radial-gradient(ellipse 80% 50% at 100% 0%, rgba(233,162,59,0.08) 0%, transparent 50%),
+    radial-gradient(ellipse 60% 40% at 0% 100%, rgba(192,112,31,0.06) 0%, transparent 45%);
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:none;background:none}
+ul{list-style:none}
+.container{width:min(1180px,92%);margin-inline:auto}
+.section{padding:88px 0}
+.section-title{
+  font-family:var(--font-serif);
+  font-size:clamp(1.75rem,3.5vw,2.5rem);
+  font-weight:600;
+  letter-spacing:-0.02em;
+  margin-bottom:8px;
+}
+.section-sub{color:var(--muted);margin-bottom:36px;max-width:520px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:14px 24px;border-radius:999px;font-weight:600;font-size:0.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  white-space:nowrap;
+}
+.btn:active{transform:scale(0.97)}
+.btn-primary{
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  color:#fff;box-shadow:0 8px 24px rgba(192,112,31,0.35);
+}
+.btn-primary:hover{box-shadow:0 12px 32px rgba(192,112,31,0.45);transform:translateY(-1px)}
+.btn-ghost{
+  background:transparent;color:var(--text);
+  border:1.5px solid var(--border);
+}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.btn-sm{padding:10px 16px;font-size:0.875rem}
+.chip{
+  display:inline-flex;align-items:center;gap:4px;
+  padding:4px 10px;border-radius:999px;font-size:0.75rem;font-weight:500;
+  background:var(--bg-soft);color:var(--text-soft);border:1px solid var(--border);
+}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  *,*::before,*::after{animation-duration:0.01ms!important;animation-iteration-count:1!important;transition-duration:0.01ms!important}
+}
+
+/* HEADER */
+.header{
+  position:fixed;inset:0 0 auto 0;z-index:100;
+  height:var(--header-h);padding-top:var(--safe-t);
+  display:flex;align-items:center;
+  background:transparent;transition:background .3s,box-shadow .3s,backdrop-filter .3s;
+}
+.header.scrolled{
+  background:var(--header-bg);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  box-shadow:0 1px 0 var(--border);
+}
+.header-inner{
+  width:min(1180px,92%);margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+}
+.logo{
+  font-family:var(--font-serif);font-weight:700;font-size:1.25rem;
+  display:flex;align-items:center;gap:8px;letter-spacing:-0.02em;
+}
+.logo span{color:var(--accent)}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{
+  padding:8px 12px;border-radius:8px;font-size:0.9rem;font-weight:500;
+  color:var(--text-soft);transition:color .2s,background .2s;
+}
+.nav a:hover{color:var(--accent);background:var(--accent-soft)}
+.header-actions{display:flex;align-items:center;gap:8px}
+.lang-switch,.theme-btn{
+  width:40px;height:40px;border-radius:50%;
+  display:grid;place-items:center;
+  background:var(--bg-soft);border:1px solid var(--border);
+  font-size:0.8rem;font-weight:600;transition:background .2s;
+}
+.lang-switch:hover,.theme-btn:hover{background:var(--accent-soft)}
+.lang-menu{
+  position:absolute;top:calc(100% + 8px);right:0;
+  background:var(--card-bg);border:1px solid var(--border);
+  border-radius:12px;padding:6px;box-shadow:var(--shadow);
+  display:none;min-width:100px;z-index:20;
+}
+.lang-menu.open{display:block}
+.lang-menu button{
+  display:block;width:100%;text-align:left;padding:8px 12px;
+  border-radius:8px;font-size:0.875rem;font-weight:500;
+}
+.lang-menu button:hover,.lang-menu button.active{background:var(--accent-soft);color:var(--accent)}
+.lang-wrap{position:relative}
+.burger{display:none;width:40px;height:40px;border-radius:50%;background:var(--bg-soft);border:1px solid var(--border);place-items:center}
+.burger span{display:block;width:16px;height:2px;background:var(--text);margin:3px 0;border-radius:1px;transition:.2s}
+.mobile-nav{
+  display:none;position:fixed;inset:var(--header-h) 0 auto 0;z-index:99;
+  background:var(--header-bg);backdrop-filter:blur(16px);
+  padding:16px;border-bottom:1px solid var(--border);
+}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:12px 16px;font-weight:500;border-radius:10px}
+.mobile-nav a:hover{background:var(--accent-soft);color:var(--accent)}
+
+/* HERO */
+.hero{
+  min-height:100vh;min-height:100dvh;
+  display:flex;align-items:center;justify-content:center;
+  position:relative;overflow:hidden;
+  background:var(--hero-grad);color:#f8f0e6;
+  padding:calc(var(--header-h) + 40px) 0 80px;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 90% 60% at 50% -10%, rgba(233,162,59,0.28) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 40% at 15% 70%, rgba(192,112,31,0.22) 0%, transparent 50%),
+    radial-gradient(ellipse 45% 35% at 85% 60%, rgba(245,208,138,0.12) 0%, transparent 50%),
+    radial-gradient(ellipse 70% 50% at 50% 100%, rgba(0,0,0,0.35) 0%, transparent 60%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0.35;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size:180px;mix-blend-mode:overlay;
+}
+.hero-orbs{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:1}
+.orb{
+  position:absolute;border-radius:50%;filter:blur(70px);
+  background:var(--orb);animation:float 20s ease-in-out infinite;
+  will-change:transform;
+}
+.orb-1{width:420px;height:420px;top:-5%;left:-8%;animation-delay:0s;background:rgba(233,162,59,0.4)}
+.orb-2{width:360px;height:360px;bottom:-10%;right:-10%;animation-delay:-7s;background:rgba(192,112,31,0.35)}
+.orb-3{width:220px;height:220px;top:35%;right:18%;animation-delay:-14s;background:rgba(245,208,138,0.22)}
+.orb-4{width:160px;height:160px;top:55%;left:20%;animation-delay:-4s;background:rgba(233,162,59,0.18);filter:blur(50px)}
+.orb-5{width:280px;height:280px;top:5%;right:25%;animation-delay:-10s;background:rgba(180,90,30,0.2);filter:blur(80px)}
+@keyframes float{
+  0%,100%{transform:translate(0,0) scale(1)}
+  33%{transform:translate(40px,-50px) scale(1.05)}
+  66%{transform:translate(-30px,25px) scale(0.95)}
+}
+.hero-rays{
+  position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden;
+}
+.hero-rays span{
+  position:absolute;top:50%;left:50%;width:2px;height:140%;
+  background:linear-gradient(to bottom,transparent,rgba(245,208,138,0.07),transparent);
+  transform-origin:center top;
+  animation:rayPulse 8s ease-in-out infinite;
+}
+@keyframes rayPulse{0%,100%{opacity:0.3}50%{opacity:0.7}}
+.stars{position:absolute;inset:0;pointer-events:none;z-index:1}
+.star{
+  position:absolute;border-radius:50%;background:#fff;
+  opacity:0;animation:twinkle 4s ease-in-out infinite;
+  box-shadow:0 0 6px rgba(255,255,255,0.5);
+}
+.star.big{width:3px;height:3px;box-shadow:0 0 10px rgba(245,208,138,0.8)}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(0.6)}50%{opacity:0.95;transform:scale(1)}}
+.hero-content{position:relative;z-index:2;text-align:center;max-width:780px;padding:0 20px}
+.hero-tag{
+  display:inline-block;padding:6px 14px;border-radius:999px;
+  background:rgba(255,255,255,0.08);border:1px solid rgba(245,208,138,0.25);
+  font-size:0.8rem;font-weight:500;letter-spacing:0.04em;text-transform:uppercase;
+  margin-bottom:20px;color:rgba(255,255,255,0.9);
+  backdrop-filter:blur(8px);box-shadow:0 0 24px rgba(233,162,59,0.15);
+}
+.hero h1{
+  font-family:var(--font-serif);font-size:clamp(2.2rem,6vw,3.8rem);
+  font-weight:700;line-height:1.15;letter-spacing:-0.03em;margin-bottom:16px;
+  text-shadow:0 2px 40px rgba(0,0,0,0.3);
+}
+.hero h1 .grad{
+  background:linear-gradient(135deg,#f5d08a 0%,#e9a23b 40%,#f8e4b0 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  filter:drop-shadow(0 0 28px rgba(233,162,59,0.35));
+}
+.hero-desc{font-size:1.05rem;color:rgba(255,255,255,0.78);max-width:520px;margin:0 auto 32px;text-shadow:0 1px 12px rgba(0,0,0,0.25)}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:48px}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:16px;
+  max-width:640px;margin:0 auto;padding-top:24px;
+  border-top:1px solid rgba(245,208,138,0.15);
+}
+.stat{text-align:center}
+.stat-num{font-family:var(--font-serif);font-size:1.75rem;font-weight:700;color:#f5d08a;text-shadow:0 0 20px rgba(233,162,59,0.4)}
+.stat-label{font-size:0.8rem;color:rgba(255,255,255,0.6);margin-top:2px}
+
+/* ROOMS */
+.rooms-controls{
+  display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px;align-items:center;
+}
+.filter-group{display:flex;flex-wrap:wrap;gap:6px}
+.filter-btn{
+  padding:8px 14px;border-radius:999px;font-size:0.82rem;font-weight:500;
+  background:var(--bg-soft);border:1px solid var(--border);color:var(--text-soft);
+  transition:all .2s;
+}
+.filter-btn:hover,.filter-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.search-sort{display:flex;flex-wrap:wrap;gap:10px;margin-left:auto;align-items:center}
+.search-box{
+  position:relative;min-width:200px;
+}
+.search-box input{
+  width:100%;padding:10px 14px 10px 38px;border-radius:999px;
+  border:1px solid var(--border);background:var(--card-bg);outline:none;
+  transition:border .2s;
+}
+.search-box input:focus{border-color:var(--accent)}
+.search-box svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);opacity:0.45;width:16px;height:16px}
+.sort-select{
+  padding:10px 14px;border-radius:999px;border:1px solid var(--border);
+  background:var(--card-bg);outline:none;min-width:160px;
+}
+.fav-toggle{
+  padding:10px 14px;border-radius:999px;border:1px solid var(--border);
+  background:var(--bg-soft);font-size:0.85rem;font-weight:500;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.fav-toggle.active{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+
+.rooms-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;
+}
+.room-card{
+  background:var(--card-bg);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--border);box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;cursor:pointer;
+  display:flex;flex-direction:column;
+}
+.room-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.room-img-wrap{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--bg-soft)}
+.room-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.room-card:hover .room-img-wrap img{transform:scale(1.05)}
+.room-rating{
+  position:absolute;top:12px;left:12px;
+  background:rgba(0,0,0,0.55);backdrop-filter:blur(6px);color:#fff;
+  padding:4px 10px;border-radius:999px;font-size:0.78rem;font-weight:600;
+  display:flex;align-items:center;gap:3px;
+}
+.room-photos-badge{
+  position:absolute;top:12px;right:12px;
+  background:rgba(0,0,0,0.5);color:#fff;padding:4px 9px;border-radius:999px;
+  font-size:0.72rem;font-weight:500;
+}
+.fav-btn{
+  position:absolute;bottom:12px;right:12px;
+  width:36px;height:36px;border-radius:50%;
+  background:rgba(255,255,255,0.9);display:grid;place-items:center;
+  transition:transform .2s,background .2s;color:#c0701f;
+}
+.fav-btn:hover{transform:scale(1.1)}
+.fav-btn.active{background:var(--accent);color:#fff}
+.room-body{padding:16px 18px 18px;flex:1;display:flex;flex-direction:column}
+.room-name{font-family:var(--font-serif);font-size:1.15rem;font-weight:600;margin-bottom:8px}
+.room-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.room-footer{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.room-price{font-weight:700;font-size:1.05rem}
+.room-price span{font-weight:400;font-size:0.8rem;color:var(--muted)}
+.room-more{font-size:0.875rem;font-weight:600;color:var(--accent)}
+
+/* MODAL */
+.modal-overlay{
+  position:fixed;inset:0;z-index:200;background:rgba(0,0,0,0.6);
+  backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;
+  padding:20px;overflow-y:auto;
+}
+.modal-overlay.open{display:flex}
+.modal{
+  background:var(--card-bg);border-radius:20px;width:min(920px,100%);
+  max-height:92vh;overflow-y:auto;box-shadow:var(--shadow-lg);
+  position:relative;animation:modalIn .3s ease;
+}
+@keyframes modalIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.modal-close{
+  position:absolute;top:14px;right:14px;z-index:10;
+  width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,0.5);color:#fff;
+  display:grid;place-items:center;font-size:1.2rem;
+}
+.gallery{position:relative;aspect-ratio:16/10;background:#111;overflow:hidden}
+.gallery-main{width:100%;height:100%;object-fit:cover}
+.gallery-nav{
+  position:absolute;top:50%;transform:translateY(-50%);
+  width:42px;height:42px;border-radius:50%;background:rgba(0,0,0,0.5);color:#fff;
+  display:grid;place-items:center;font-size:1.3rem;z-index:5;
+}
+.gallery-nav.prev{left:12px}
+.gallery-nav.next{right:12px}
+.gallery-caption{
+  position:absolute;bottom:0;left:0;right:0;padding:12px 16px;
+  background:linear-gradient(transparent,rgba(0,0,0,0.7));color:#fff;font-size:0.9rem;
+}
+.gallery-thumbs{display:flex;gap:8px;padding:12px 16px;overflow-x:auto}
+.gallery-thumbs img{
+  width:64px;height:48px;object-fit:cover;border-radius:8px;cursor:pointer;
+  opacity:0.6;border:2px solid transparent;transition:opacity .2s,border .2s;
+}
+.gallery-thumbs img.active{opacity:1;border-color:var(--accent)}
+.modal-body{padding:20px 24px 28px}
+.modal-title{font-family:var(--font-serif);font-size:1.5rem;margin-bottom:6px}
+.modal-meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.modal-desc{color:var(--text-soft);margin-bottom:16px;line-height:1.6}
+.modal-amenities{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.modal-price-row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.modal-price{font-size:1.4rem;font-weight:700}
+.modal-price span{font-size:0.9rem;font-weight:400;color:var(--muted)}
+
+.reviews-block{border-top:1px solid var(--border);padding-top:20px}
+.reviews-title{font-weight:600;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.review{padding:12px 0;border-bottom:1px solid var(--border)}
+.review:last-child{border-bottom:none}
+.review-head{display:flex;align-items:center;gap:10px;margin-bottom:4px}
+.review-name{font-weight:600;font-size:0.9rem}
+.review-stars{color:var(--accent);font-size:0.85rem}
+.review-text{font-size:0.9rem;color:var(--text-soft)}
+.review-form{margin-top:16px;display:grid;gap:10px}
+.review-form input,.review-form textarea,.review-form select{
+  padding:10px 14px;border-radius:10px;border:1px solid var(--border);
+  background:var(--bg);outline:none;width:100%;
+}
+.review-form textarea{min-height:80px;resize:vertical}
+.review-note{font-size:0.75rem;color:var(--muted);margin-top:6px}
+
+/* DESTINATIONS */
+.dest-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.dest-card{
+  background:var(--card-bg);border-radius:var(--radius);padding:22px;
+  border:1px solid var(--border);box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;
+}
+.dest-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.dest-name{font-family:var(--font-serif);font-size:1.25rem;font-weight:600;margin-bottom:8px}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.dest-note{font-size:0.9rem;color:var(--text-soft);margin-bottom:16px}
+.dest-actions{display:flex;flex-wrap:wrap;gap:8px}
+
+/* AMENITIES */
+.amen-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.amen-card{
+  background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);
+  padding:24px 20px;text-align:center;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;
+}
+.amen-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.amen-icon{
+  width:52px;height:52px;border-radius:14px;margin:0 auto 14px;
+  background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;font-size:1.4rem;
+}
+.amen-title{font-weight:600;margin-bottom:4px}
+.amen-desc{font-size:0.85rem;color:var(--muted)}
+
+/* DINING / FOOD */
+.food-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.food-card{
+  background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.food-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.food-img{
+  aspect-ratio:16/10;background:var(--bg-soft);display:grid;place-items:center;
+  font-size:2.8rem;position:relative;overflow:hidden;
+}
+.food-img::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(192,112,31,0.15),transparent 60%);
+}
+.food-body{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column}
+.food-meal{font-size:0.75rem;font-weight:600;text-transform:uppercase;letter-spacing:0.04em;color:var(--accent);margin-bottom:6px}
+.food-name{font-family:var(--font-serif);font-size:1.15rem;font-weight:600;margin-bottom:8px}
+.food-desc{font-size:0.9rem;color:var(--text-soft);margin-bottom:12px;flex:1}
+.food-meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.food-price{font-weight:700;margin-left:auto;color:var(--accent)}
+.services-extra{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:28px;
+}
+.service-row{
+  display:flex;gap:14px;align-items:flex-start;
+  background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius-sm);
+  padding:16px 18px;box-shadow:var(--shadow);
+}
+.service-row .s-icon{
+  width:42px;height:42px;border-radius:12px;flex-shrink:0;
+  background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;font-size:1.2rem;
+}
+.service-row h4{font-size:0.95rem;font-weight:600;margin-bottom:2px}
+.service-row p{font-size:0.85rem;color:var(--muted)}
+
+/* BOOKING */
+.booking-grid{display:grid;grid-template-columns:1.2fr 0.8fr;gap:28px;align-items:start}
+.form-card,.summary-card{
+  background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);
+  padding:28px;box-shadow:var(--shadow);
+}
+.form-grid{display:grid;gap:14px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-group label{display:block;font-size:0.85rem;font-weight:500;margin-bottom:6px;color:var(--text-soft)}
+.form-group input,.form-group select{
+  width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--border);
+  background:var(--bg);outline:none;transition:border .2s;
+}
+.form-group input:focus,.form-group select:focus{border-color:var(--accent)}
+.check-row{display:flex;align-items:center;gap:10px;font-size:0.9rem}
+.check-row input{width:18px;height:18px;accent-color:var(--accent)}
+.summary-card{background:linear-gradient(160deg,#2c1f14,#4a3422);color:#f8f0e6;position:sticky;top:calc(var(--header-h) + 16px)}
+[data-theme="dark"] .summary-card{background:linear-gradient(160deg,#120e0b,#2a1c12)}
+.summary-title{font-family:var(--font-serif);font-size:1.3rem;margin-bottom:18px}
+.summary-line{display:flex;justify-content:space-between;padding:8px 0;font-size:0.95rem;border-bottom:1px solid rgba(255,255,255,0.1)}
+.summary-line:last-of-type{border:none}
+.summary-total{margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,0.2);
+  display:flex;justify-content:space-between;align-items:baseline}
+.summary-total strong{font-size:1.5rem;color:#f5d08a}
+.summary-note{font-size:0.8rem;opacity:0.7;margin-top:12px}
+
+/* TESTIMONIALS */
+.testimonials{text-align:center}
+.t-slider{position:relative;max-width:640px;margin:0 auto 24px;min-height:160px}
+.t-slide{display:none;animation:fadeIn .5s}
+.t-slide.active{display:block}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.t-quote{font-family:var(--font-serif);font-size:1.25rem;line-height:1.5;margin-bottom:16px;color:var(--text)}
+.t-author{font-weight:600;color:var(--accent)}
+.t-role{font-size:0.85rem;color:var(--muted)}
+.t-dots{display:flex;justify-content:center;gap:8px}
+.t-dot{width:10px;height:10px;border-radius:50%;background:var(--border);cursor:pointer;transition:background .2s}
+.t-dot.active{background:var(--accent)}
+
+/* FAQ */
+.faq-list{max-width:720px}
+details{
+  background:var(--card-bg);border:1px solid var(--border);border-radius:12px;
+  margin-bottom:10px;overflow:hidden;
+}
+summary{
+  padding:16px 20px;font-weight:600;cursor:pointer;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--accent);font-weight:400}
+details[open] summary::after{content:"−"}
+details p{padding:0 20px 16px;color:var(--text-soft);font-size:0.95rem}
+
+/* FOOTER */
+.footer{
+  background:var(--bg-soft);border-top:1px solid var(--border);
+  padding:48px 0 calc(32px + var(--safe-b));
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;margin-bottom:32px}
+.footer-logo{font-family:var(--font-serif);font-size:1.3rem;font-weight:700;margin-bottom:10px}
+.footer-logo span{color:var(--accent)}
+.footer p,.footer a{font-size:0.9rem;color:var(--text-soft)}
+.footer a:hover{color:var(--accent)}
+.footer h4{font-size:0.85rem;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:12px;color:var(--muted)}
+.footer-bottom{padding-top:20px;border-top:1px solid var(--border);font-size:0.85rem;color:var(--muted);text-align:center}
+.disclaimer{font-size:0.8rem;color:var(--muted);margin-top:8px;text-align:center}
+
+/* FLOATING CTA */
+.float-cta{
+  display:none;position:fixed;bottom:calc(20px + var(--safe-b));right:20px;z-index:90;
+  box-shadow:0 8px 28px rgba(192,112,31,0.4);
+}
+
+/* EMPTY STATE */
+.empty-state{text-align:center;padding:48px 20px;color:var(--muted)}
+.empty-state p{margin-bottom:12px}
+
+/* RESPONSIVE */
+@media (max-width:900px){
+  .nav{display:none}
+  .burger{display:grid}
+  .booking-grid{grid-template-columns:1fr}
+  .summary-card{position:static}
+  .footer-grid{grid-template-columns:1fr;gap:24px}
+  .hero-stats{grid-template-columns:repeat(2,1fr);gap:20px}
+  .form-row{grid-template-columns:1fr}
+  .float-cta{display:inline-flex}
+}
+@media (max-width:600px){
+  .section{padding:64px 0}
+  .rooms-controls{flex-direction:column;align-items:stretch}
+  .search-sort{margin-left:0;width:100%}
+  .search-box{min-width:0;flex:1}
+  .rooms-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="header" id="header">
+  <div class="header-inner">
+    <a href="#" class="logo">Baxt <span>mehmon uyi</span></a>
+    <nav class="nav" id="nav">
+      <a href="#rooms" data-i18n="nav_rooms">Xonalar</a>
+      <a href="#destinations" data-i18n="nav_dest">Yo‘nalishlar</a>
+      <a href="#amenities" data-i18n="nav_amen">Qulayliklar</a>
+      <a href="#dining" data-i18n="nav_food">Ovqat</a>
+      <a href="#booking" data-i18n="nav_book">Bron</a>
+      <a href="#testimonials" data-i18n="nav_reviews">Fikrlar</a>
+      <a href="#faq" data-i18n="nav_faq">Savollar</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-wrap">
+        <button class="lang-switch" id="langBtn" aria-label="Language">UZ</button>
+        <div class="lang-menu" id="langMenu">
+          <button data-lang="uz" class="active">O‘zbekcha</button>
+          <button data-lang="ru">Русский</button>
+          <button data-lang="en">English</button>
+        </div>
+      </div>
+      <button class="theme-btn" id="themeBtn" aria-label="Theme">☀</button>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <a href="#rooms" data-i18n="nav_rooms">Xonalar</a>
+  <a href="#destinations" data-i18n="nav_dest">Yo‘nalishlar</a>
+  <a href="#amenities" data-i18n="nav_amen">Qulayliklar</a>
+  <a href="#dining" data-i18n="nav_food">Ovqat</a>
+  <a href="#booking" data-i18n="nav_book">Bron</a>
+  <a href="#testimonials" data-i18n="nav_reviews">Fikrlar</a>
+  <a href="#faq" data-i18n="nav_faq">Savollar</a>
+</div>
+
+<section class="hero" id="hero">
+  <div class="hero-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+    <div class="orb orb-5"></div>
+  </div>
+  <div class="hero-rays" id="heroRays"></div>
+  <div class="stars" id="stars"></div>
+  <div class="hero-content">
+    <div class="hero-tag" data-i18n="hero_tag">Toshkent va O‘zbekiston viloyatlari</div>
+    <h1><span data-i18n="hero_title1">Uyingizdek issiq,</span> <span class="grad" data-i18n="hero_title2">mehmondek aziz</span></h1>
+    <p class="hero-desc" data-i18n="hero_desc">Baxt mehmon uyi — oilaviy dam olish, ish safari yoki sayohat uchun qulay xonalar. Issiq mehmonxona muhiti va milliy mehmondo‘stlik.</p>
+    <div class="hero-btns">
+      <a href="#booking" class="btn btn-primary" data-i18n="hero_btn_book">Xona bron qilish</a>
+      <a href="#rooms" class="btn btn-ghost" style="color:#fff;border-color:rgba(255,255,255,0.3)" data-i18n="hero_btn_rooms">Xonalarni ko‘rish</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num" data-count="12">0</div><div class="stat-label" data-i18n="stat_rooms">xona</div></div>
+      <div class="stat"><div class="stat-num" data-count="4.9" data-decimal="1">0</div><div class="stat-label" data-i18n="stat_rating">reyting</div></div>
+      <div class="stat"><div class="stat-num" data-count="2400">0</div><div class="stat-label" data-i18n="stat_guests">mehmon</div></div>
+      <div class="stat"><div class="stat-num" data-count="8">0</div><div class="stat-label" data-i18n="stat_years">yillik tajriba</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="rooms">
+  <div class="container">
+    <h2 class="section-title reveal" data-i18n="rooms_title">Xonalar</h2>
+    <p class="section-sub reveal" data-i18n="rooms_sub">Ekonomdan lyuksgacha — har bir byudjet va ehtiyoj uchun. Filtrlash, qidirish va sevimlilarga qo‘shish mumkin.</p>
+
+    <div class="rooms-controls reveal">
+      <div class="filter-group" id="catFilters">
+        <button class="filter-btn active" data-cat="all" data-i18n="filter_all">Hammasi</button>
+        <button class="filter-btn" data-cat="Ekonom" data-i18n="cat_eko">Ekonom</button>
+        <button class="filter-btn" data-cat="Standart" data-i18n="cat_std">Standart</button>
+        <button class="filter-btn" data-cat="Komfort" data-i18n="cat_kom">Komfort</button>
+        <button class="filter-btn" data-cat="Oilaviy" data-i18n="cat_fam">Oilaviy</button>
+        <button class="filter-btn" data-cat="Lyuks" data-i18n="cat_lux">Lyuks</button>
+      </div>
+    </div>
+    <div class="rooms-controls reveal">
+      <div class="filter-group" id="regFilters">
+        <button class="filter-btn active" data-reg="all" data-i18n="reg_all">Barcha viloyatlar</button>
+        <button class="filter-btn" data-reg="Toshkent">Toshkent</button>
+        <button class="filter-btn" data-reg="Samarqand">Samarqand</button>
+        <button class="filter-btn" data-reg="Buxoro">Buxoro</button>
+        <button class="filter-btn" data-reg="Xorazm">Xorazm</button>
+        <button class="filter-btn" data-reg="Farg‘ona vodiysi">Farg‘ona vodiysi</button>
+        <button class="filter-btn" data-reg="Navoiy">Navoiy</button>
+        <button class="filter-btn" data-reg="Qashqadaryo">Qashqadaryo</button>
+        <button class="filter-btn" data-reg="Surxondaryo">Surxondaryo</button>
+      </div>
+      <div class="search-sort">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" id="roomSearch" data-i18n-placeholder="search_ph" placeholder="Qidirish...">
+        </div>
+        <select class="sort-select" id="sortSelect">
+          <option value="rec" data-i18n="sort_rec">Tavsiya etilgan</option>
+          <option value="price-asc" data-i18n="sort_pasc">Narx ↑</option>
+          <option value="price-desc" data-i18n="sort_pdesc">Narx ↓</option>
+          <option value="rating" data-i18n="sort_rate">Reyting</option>
+        </select>
+        <button class="fav-toggle" id="favToggle"><span>♥</span> <span data-i18n="fav_only">Saralanganlar</span></button>
+      </div>
+    </div>
+
+    <div class="rooms-grid" id="roomsGrid"></div>
+    <div class="empty-state" id="emptyState" style="display:none">
+      <p data-i18n="empty_rooms">Mos xona topilmadi. Filtrlarni o‘zgartirib ko‘ring.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="destinations" style="background:var(--bg-soft)">
+  <div class="container">
+    <h2 class="section-title reveal" data-i18n="dest_title">Qayerga borish mumkin?</h2>
+    <p class="section-sub reveal" data-i18n="dest_sub">Har bir viloyatda o‘ziga xos diqqatga sazovor joylar va qulay xonalar.</p>
+    <div class="dest-grid" id="destGrid"></div>
+  </div>
+</section>
+
+<section class="section" id="amenities">
+  <div class="container">
+    <h2 class="section-title reveal" data-i18n="amen_title">Qulayliklar va xizmatlar</h2>
+    <p class="section-sub reveal" data-i18n="amen_sub">Mehmonlarimiz uchun yaratilgan sharoitlar va qo‘shimcha xizmatlar.</p>
+    <div class="amen-grid" id="amenGrid"></div>
+    <div class="services-extra reveal" id="servicesExtra"></div>
+  </div>
+</section>
+
+<section class="section" id="dining" style="background:var(--bg-soft)">
+  <div class="container">
+    <h2 class="section-title reveal" data-i18n="food_title">Ovqatlanish</h2>
+    <p class="section-sub reveal" data-i18n="food_sub">Milliy taomlar, nonushta va buyurtma bo‘yicha kechki ovqat. Barcha taomlar yangi mahsulotlardan tayyorlanadi.</p>
+    <div class="food-grid" id="foodGrid"></div>
+  </div>
+</section>
+
+<section class="section" id="booking">
+  <div class="container">
+    <h2 class="section-title reveal" data-i18n="book_title">Bron va narx kalkulyatori</h2>
+    <p class="section-sub reveal" data-i18n="book_sub">Sanalarni tanlang, xonani belgilang — jami summa darrov hisoblanadi.</p>
+    <div class="booking-grid reveal">
+      <div class="form-card">
+        <form id="bookForm" class="form-grid">
+          <div class="form-row">
+            <div class="form-group">
+              <label data-i18n="form_name">Ism</label>
+              <input type="text" id="bookName" required placeholder="Ismingiz">
+            </div>
+            <div class="form-group">
+              <label data-i18n="form_phone">Telefon</label>
+              <input type="tel" id="bookPhone" required placeholder="+998 90 123 45 67">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label data-i18n="form_checkin">Kelish sanasi</label>
+              <input type="date" id="bookIn" required>
+            </div>
+            <div class="form-group">
+              <label data-i18n="form_checkout">Ketish sanasi</label>
+              <input type="date" id="bookOut" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label data-i18n="form_room">Xona</label>
+            <select id="bookRoom" required></select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label data-i18n="form_guests">Mehmonlar soni</label>
+              <input type="number" id="bookGuests" min="1" max="8" value="2" required>
+            </div>
+            <div class="form-group" style="display:flex;align-items:flex-end">
+              <label class="check-row">
+                <input type="checkbox" id="bookBreakfast">
+                <span data-i18n="form_breakfast">Nonushta (+30 000 so‘m / kishi / kun)</span>
+              </label>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;margin-top:8px" data-i18n="form_submit">Bron so‘rovini yuborish</button>
+        </form>
+      </div>
+      <div class="summary-card">
+        <div class="summary-title" data-i18n="sum_title">Bron xulosasi</div>
+        <div class="summary-line"><span data-i18n="sum_room">Xona</span><span id="sumRoom">—</span></div>
+        <div class="summary-line"><span data-i18n="sum_nights">Kechalar</span><span id="sumNights">0</span></div>
+        <div class="summary-line"><span data-i18n="sum_breakfast">Nonushta</span><span id="sumBreakfast">0</span></div>
+        <div class="summary-total"><span data-i18n="sum_total">JAMI</span><strong id="sumTotal">0 so‘m</strong></div>
+        <p class="summary-note" data-i18n="sum_note">Narxlar namunaviy. Yakuniy tasdiq operator tomonidan beriladi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section testimonials" id="testimonials">
+  <div class="container">
+    <h2 class="section-title reveal" data-i18n="rev_title">Mehmonlar fikrlari</h2>
+    <div class="t-slider reveal" id="tSlider">
+      <div class="t-slide active">
+        <p class="t-quote">"Xona juda toza, nonushta mazali. Oilamiz bilan dam oldik — bolalar uchun ham qulay."</p>
+        <div class="t-author">Dilnoza A.</div>
+        <div class="t-role">Toshkent</div>
+      </div>
+      <div class="t-slide">
+        <p class="t-quote">"Samarqanddagi xonamiz ajoyib joylashgan edi. Xodimlar juda mehribon va yordam berishdi."</p>
+        <div class="t-author">Алексей К.</div>
+        <div class="t-role">Москва</div>
+      </div>
+      <div class="t-slide">
+        <p class="t-quote">"Quiet, comfortable and great value. Will definitely come back next trip to Bukhara."</p>
+        <div class="t-author">Sarah M.</div>
+        <div class="t-role">London</div>
+      </div>
+    </div>
+    <div class="t-dots" id="tDots">
+      <button class="t-dot active" data-i="0"></button>
+      <button class="t-dot" data-i="1"></button>
+      <button class="t-dot" data-i="2"></button>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq" style="background:var(--bg-soft)">
+  <div class="container">
+    <h2 class="section-title reveal" data-i18n="faq_title">Ko‘p so‘raladigan savollar</h2>
+    <div class="faq-list reveal">
+      <details>
+        <summary data-i18n="faq_q1">Kirish va chiqish vaqti qanday?</summary>
+        <p data-i18n="faq_a1">Kirish soat 14:00 dan, chiqish 12:00 gacha. Erta kirish yoki kech chiqish mumkinligi oldindan so‘raladi.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq_q2">Bolalar bilan joylashish mumkinmi?</summary>
+        <p data-i18n="faq_a2">Ha. 6 yoshgacha bolalar qo‘shimcha to‘lovsiz joylashadi. Kattaroq bolalar uchun qo‘shimcha joy so‘raladi.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq_q3">Bronni bekor qilish qoidalari qanday?</summary>
+        <p data-i18n="faq_a3">Kelish sanasidan 48 soat oldin bekor qilinsa, to‘lov qaytariladi. Keyinroq — xona turiga qarab shartlar qo‘llanadi.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq_q4">Aeroport yoki vokzaldan transfer bormi?</summary>
+        <p data-i18n="faq_a4">Ha, oldindan buyurtma berilsa, pullik transfer tashkil qilinadi. Narx masofaga bog‘liq.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Baxt <span>mehmon uyi</span></div>
+        <p data-i18n="footer_about">Toshkent va O‘zbekiston viloyatlarida issiq mehmonxona. Oilaviy muhit, toza xonalar, milliy mehmondo‘stlik.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer_contact">Aloqa</h4>
+        <p>Toshkent, Amir Temur ko‘chasi, 45</p>
+        <p><a href="tel:+998901234567">+998 90 123 45 67</a></p>
+        <p><a href="mailto:info@baxt-mehmon.uz">info@baxt-mehmon.uz</a></p>
+      </div>
+      <div>
+        <h4 data-i18n="footer_links">Havolalar</h4>
+        <p><a href="#rooms" data-i18n="nav_rooms">Xonalar</a></p>
+        <p><a href="#booking" data-i18n="nav_book">Bron</a></p>
+        <p><a href="#faq" data-i18n="nav_faq">Savollar</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Baxt mehmon uyi.</span>
+      <p class="disclaimer" data-i18n="disclaimer">Namunaviy ma’lumotlar: telefon, manzil, narxlar va izohlar haqiqiy emas. Bu demo sayt.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#booking" class="btn btn-primary float-cta" data-i18n="hero_btn_book">Bron qilish</a>
+
+<!-- ROOM MODAL -->
+<div class="modal-overlay" id="roomModal">
+  <div class="modal" id="modalInner">
+    <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+    <div class="gallery">
+      <img class="gallery-main" id="galleryMain" src="" alt="">
+      <button class="gallery-nav prev" id="galPrev">‹</button>
+      <button class="gallery-nav next" id="galNext">›</button>
+      <div class="gallery-caption" id="galleryCaption"></div>
+    </div>
+    <div class="gallery-thumbs" id="galleryThumbs"></div>
+    <div class="modal-body">
+      <h3 class="modal-title" id="modalTitle"></h3>
+      <div class="modal-meta" id="modalMeta"></div>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-amenities" id="modalAmenities"></div>
+      <div class="modal-price-row">
+        <div class="modal-price" id="modalPrice"></div>
+        <button class="btn btn-primary" id="modalBookBtn" data-i18n="modal_book">Shu xonani bron qilish</button>
+      </div>
+      <div class="reviews-block">
+        <div class="reviews-title"><span data-i18n="reviews_title">Izohlar</span> <span id="modalAvgRating"></span></div>
+        <div id="modalReviews"></div>
+        <form class="review-form" id="reviewForm">
+          <input type="text" id="revName" required data-i18n-placeholder="rev_name_ph" placeholder="Ismingiz">
+          <select id="revStars">
+            <option value="5">★★★★★</option>
+            <option value="4">★★★★</option>
+            <option value="3">★★★</option>
+          </select>
+          <textarea id="revText" required data-i18n-placeholder="rev_text_ph" placeholder="Fikringiz..."></textarea>
+          <button type="submit" class="btn btn-primary btn-sm" data-i18n="rev_submit">Izoh qoldirish</button>
+          <p class="review-note" data-i18n="rev_note">Izohlar faqat shu qurilmada saqlanadi.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ========= i18n ========= */
+const I18N = {
+  nav_rooms: ["Xonalar","Номера","Rooms"],
+  nav_dest: ["Yo‘nalishlar","Направления","Destinations"],
+  nav_amen: ["Qulayliklar","Удобства","Amenities"],
+  nav_food: ["Ovqat","Еда","Food"],
+  nav_book: ["Bron","Бронь","Book"],
+  nav_reviews: ["Fikrlar","Отзывы","Reviews"],
+  nav_faq: ["Savollar","Вопросы","FAQ"],
+  hero_tag: ["Toshkent va O‘zbekiston viloyatlari","Ташкент и регионы Узбекистана","Tashkent & regions of Uzbekistan"],
+  hero_title1: ["Uyingizdek issiq,","Тепло, как дома,","Warm like home,"],
+  hero_title2: ["mehmondek aziz","дорог как гость","dear as a guest"],
+  hero_desc: ["Baxt mehmon uyi — oilaviy dam olish, ish safari yoki sayohat uchun qulay xonalar. Issiq mehmonxona muhiti va milliy mehmondo‘stlik.","Baxt mehmon uyi — уютные номера для семейного отдыха, командировок и путешествий. Тёплая атмосфера и узбекское гостеприимство.","Baxt guest house — comfortable rooms for family stays, business trips and travel. Warm atmosphere and local hospitality."],
+  hero_btn_book: ["Xona bron qilish","Забронировать","Book a room"],
+  hero_btn_rooms: ["Xonalarni ko‘rish","Смотреть номера","View rooms"],
+  stat_rooms: ["xona","номеров","rooms"],
+  stat_rating: ["reyting","рейтинг","rating"],
+  stat_guests: ["mehmon","гостей","guests"],
+  stat_years: ["yillik tajriba","лет опыта","years"],
+  rooms_title: ["Xonalar","Номера","Rooms"],
+  rooms_sub: ["Ekonomdan lyuksgacha — har bir byudjet va ehtiyoj uchun. Filtrlash, qidirish va sevimlilarga qo‘shish mumkin.","От эконома до люкса — на любой бюджет. Фильтры, поиск и избранное.","From economy to luxury — filters, search and favorites."],
+  filter_all: ["Hammasi","Все","All"],
+  cat_eko: ["Ekonom","Эконом","Economy"],
+  cat_std: ["Standart","Стандарт","Standard"],
+  cat_kom: ["Komfort","Комфорт","Comfort"],
+  cat_fam: ["Oilaviy","Семейный","Family"],
+  cat_lux: ["Lyuks","Люкс","Luxury"],
+  reg_all: ["Barcha viloyatlar","Все регионы","All regions"],
+  search_ph: ["Qidirish...","Поиск...","Search..."],
+  sort_rec: ["Tavsiya etilgan","Рекомендуемые","Recommended"],
+  sort_pasc: ["Narx ↑","Цена ↑","Price ↑"],
+  sort_pdesc: ["Narx ↓","Цена ↓","Price ↓"],
+  sort_rate: ["Reyting","Рейтинг","Rating"],
+  fav_only: ["Saralanganlar","Избранное","Favorites"],
+  empty_rooms: ["Mos xona topilmadi. Filtrlarni o‘zgartirib ko‘ring.","Подходящих номеров нет. Измените фильтры.","No rooms match. Try different filters."],
+  dest_title: ["Qayerga borish mumkin?","Куда можно поехать?","Where can you go?"],
+  dest_sub: ["Har bir viloyatda o‘ziga xos diqqatga sazovor joylar va qulay xonalar.","В каждом регионе свои достопримечательности и удобные номера.","Unique sights and comfortable rooms in every region."],
+  amen_title: ["Qulayliklar va xizmatlar","Удобства и услуги","Amenities & services"],
+  amen_sub: ["Mehmonlarimiz uchun yaratilgan sharoitlar va qo‘shimcha xizmatlar.","Условия и дополнительные услуги для гостей.","Facilities and extra services for our guests."],
+  food_title: ["Ovqatlanish","Питание","Dining"],
+  food_sub: ["Milliy taomlar, nonushta va buyurtma bo‘yicha kechki ovqat. Barcha taomlar yangi mahsulotlardan tayyorlanadi.","Национальные блюда, завтрак и ужин по заказу. Всё из свежих продуктов.","National dishes, breakfast and dinner on request. All cooked from fresh ingredients."],
+  book_title: ["Bron va narx kalkulyatori","Бронь и калькулятор","Booking & price calculator"],
+  book_sub: ["Sanalarni tanlang, xonani belgilang — jami summa darrov hisoblanadi.","Выберите даты и номер — сумма пересчитается сразу.","Pick dates and a room — total updates instantly."],
+  form_name: ["Ism","Имя","Name"],
+  form_phone: ["Telefon","Телефон","Phone"],
+  form_checkin: ["Kelish sanasi","Дата заезда","Check-in"],
+  form_checkout: ["Ketish sanasi","Дата выезда","Check-out"],
+  form_room: ["Xona","Номер","Room"],
+  form_guests: ["Mehmonlar soni","Гостей","Guests"],
+  form_breakfast: ["Nonushta (+30 000 so‘m / kishi / kun)","Завтрак (+30 000 сум / чел / сутки)","Breakfast (+30 000 UZS / person / night)"],
+  form_submit: ["Bron so‘rovini yuborish","Отправить запрос","Send booking request"],
+  sum_title: ["Bron xulosasi","Итог брони","Booking summary"],
+  sum_room: ["Xona","Номер","Room"],
+  sum_nights: ["Kechalar","Ночей","Nights"],
+  sum_breakfast: ["Nonushta","Завтрак","Breakfast"],
+  sum_total: ["JAMI","ИТОГО","TOTAL"],
+  sum_note: ["Narxlar namunaviy. Yakuniy tasdiq operator tomonidan beriladi.","Цены примерные. Подтверждение у оператора.","Sample prices. Final confirmation by staff."],
+  rev_title: ["Mehmonlar fikrlari","Отзывы гостей","Guest reviews"],
+  faq_title: ["Ko‘p so‘raladigan savollar","Частые вопросы","FAQ"],
+  faq_q1: ["Kirish va chiqish vaqti qanday?","Какое время заезда и выезда?","What are check-in and check-out times?"],
+  faq_a1: ["Kirish soat 14:00 dan, chiqish 12:00 gacha. Erta kirish yoki kech chiqish mumkinligi oldindan so‘raladi.","Заезд с 14:00, выезд до 12:00. Ранний заезд и поздний выезд — по запросу.","Check-in from 14:00, check-out until 12:00. Early/late by request."],
+  faq_q2: ["Bolalar bilan joylashish mumkinmi?","Можно ли с детьми?","Can we stay with children?"],
+  faq_a2: ["Ha. 6 yoshgacha bolalar qo‘shimcha to‘lovsiz joylashadi. Kattaroq bolalar uchun qo‘shimcha joy so‘raladi.","Да. Дети до 6 лет бесплатно. Для старших — доп. место по запросу.","Yes. Children under 6 stay free. Extra bed for older kids on request."],
+  faq_q3: ["Bronni bekor qilish qoidalari qanday?","Каковы правила отмены?","What is the cancellation policy?"],
+  faq_a3: ["Kelish sanasidan 48 soat oldin bekor qilinsa, to‘lov qaytariladi. Keyinroq — xona turiga qarab shartlar qo‘llanadi.","При отмене за 48 часов — возврат. Позже — по условиям номера.","Free cancellation 48h before arrival. Later terms depend on room type."],
+  faq_q4: ["Aeroport yoki vokzaldan transfer bormi?","Есть ли трансфер?","Is there airport/station transfer?"],
+  faq_a4: ["Ha, oldindan buyurtma berilsa, pullik transfer tashkil qilinadi. Narx masofaga bog‘liq.","Да, по предварительной заявке. Цена зависит от расстояния.","Yes, on request. Price depends on distance."],
+  footer_about: ["Toshkent va O‘zbekiston viloyatlarida issiq mehmonxona. Oilaviy muhit, toza xonalar, milliy mehmondo‘stlik.","Тёплый гостевой дом в Ташкенте и регионах. Семейная атмосфера и чистота.","A warm guest house in Tashkent and the regions. Family feel and cleanliness."],
+  footer_contact: ["Aloqa","Контакты","Contact"],
+  footer_links: ["Havolalar","Ссылки","Links"],
+  disclaimer: ["Namunaviy ma’lumotlar: telefon, manzil, narxlar va izohlar haqiqiy emas. Bu demo sayt.","Примерные данные: телефон, адрес, цены и отзывы не настоящие. Это демо.","Sample data: phone, address, prices and reviews are not real. This is a demo."],
+  modal_book: ["Shu xonani bron qilish","Забронировать этот номер","Book this room"],
+  reviews_title: ["Izohlar","Отзывы","Reviews"],
+  rev_name_ph: ["Ismingiz","Ваше имя","Your name"],
+  rev_text_ph: ["Fikringiz...","Ваш отзыв...","Your review..."],
+  rev_submit: ["Izoh qoldirish","Оставить отзыв","Submit review"],
+  rev_note: ["Izohlar faqat shu qurilmada saqlanadi.","Отзывы хранятся только на этом устройстве.","Reviews are stored only on this device."],
+  night: ["kecha","ночь","night"],
+  nights: ["kecha","ночей","nights"],
+  som: ["so‘m","сум","UZS"],
+  per_night: ["/ kecha","/ ночь","/ night"],
+  photos: ["rasm","фото","photos"],
+  see_rooms: ["Xonalarni ko‘rish shu yerda","Смотреть номера здесь","See rooms here"],
+  maps: ["Xaritada ochish","Открыть на карте","Open in Maps"],
+  capacity: ["kishi","чел.","guests"],
+  m2: ["m²","м²","m²"]
+};
+
+let lang = 0; // 0=uz, 1=ru, 2=en
+function T(key) {
+  const v = I18N[key];
+  if (!v) return key;
+  return v[lang] || v[0];
+}
+function applyI18n() {
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const k = el.getAttribute("data-i18n");
+    if (I18N[k]) el.textContent = T(k);
+  });
+  document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
+    const k = el.getAttribute("data-i18n-placeholder");
+    if (I18N[k]) el.placeholder = T(k);
+  });
+  document.documentElement.lang = ["uz","ru","en"][lang];
+  document.getElementById("langBtn").textContent = ["UZ","RU","EN"][lang];
+  document.querySelectorAll("#langMenu button").forEach(b => {
+    b.classList.toggle("active", b.dataset.lang === ["uz","ru","en"][lang]);
+  });
+  // update sort options
+  const sel = document.getElementById("sortSelect");
+  if (sel) {
+    sel.options[0].text = T("sort_rec");
+    sel.options[1].text = T("sort_pasc");
+    sel.options[2].text = T("sort_pdesc");
+    sel.options[3].text = T("sort_rate");
+  }
+  renderRooms();
+  renderDestinations();
+  updateSummary();
+}
+
+/* ========= Theme ========= */
+function getPreferredTheme() {
+  try {
+    const s = localStorage.getItem("baxt-theme");
+    if (s) return s;
+  } catch(e){}
+  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+}
+function setTheme(t) {
+  document.documentElement.setAttribute("data-theme", t);
+  document.getElementById("themeBtn").textContent = t === "dark" ? "☾" : "☀";
+  try { localStorage.setItem("baxt-theme", t); } catch(e){}
+}
+setTheme(getPreferredTheme());
+
+/* ========= Data ========= */
+const REGIONS = ["Toshkent","Samarqand","Buxoro","Xorazm","Farg‘ona vodiysi","Navoiy","Qashqadaryo","Surxondaryo"];
+const CATS = ["Ekonom","Standart","Komfort","Oilaviy","Lyuks"];
+const CAPTIONS = ["Yotoqxona","Mehmonxona","Hammom","Manzara","Balkon","Ish stoli","Mini-oshxona","Hovli"];
+const CAPTIONS_I18N = {
+  Yotoqxona: ["Yotoqxona","Спальня","Bedroom"],
+  Mehmonxona: ["Mehmonxona","Гостиная","Living room"],
+  Hammom: ["Hammom","Ванная","Bathroom"],
+  Manzara: ["Manzara","Вид","View"],
+  Balkon: ["Balkon","Балкон","Balcony"],
+  "Ish stoli": ["Ish stoli","Рабочий стол","Desk"],
+  "Mini-oshxona": ["Mini-oshxona","Мини-кухня","Kitchenette"],
+  Hovli: ["Hovli","Двор","Courtyard"]
+};
+
+// Unsplash interior-ish photo IDs (stable)
+const PHOTO_POOL = [
+  "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80",
+  "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800&q=80",
+  "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&q=80",
+  "https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=800&q=80",
+  "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80",
+  "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?w=800&q=80",
+  "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&q=80",
+  "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800&q=80",
+  "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=800&q=80",
+  "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800&q=80",
+  "https://images.unsplash.com/photo-1631889993959-41b4e9c6e3c5?w=800&q=80",
+  "https://images.unsplash.com/photo-1540518614846-7eded433c457?w=800&q=80"
+];
+
+function seeded(n) {
+  let x = Math.sin(n) * 10000;
+  return x - Math.floor(x);
+}
+
+const ROOM_NAMES = {
+  Ekonom: ["Yengil dam","Oddiy qulaylik","Qulay burchak","Shinam xona","Oddiy uy"],
+  Standart: ["Klassik xona","Zamonaviy standart","Issiq burchak","Shahar manzarasi","Yashil hovli"],
+  Komfort: ["Komfort plus","Yumshoq dam","Oltin soat","Tinchlik","Nurli xona"],
+  Oilaviy: ["Oilaviy uy","Katta oila","Bolalar bog‘i","Birga dam","Oila qal’asi"],
+  Lyuks: ["Oltin lyuks","Prezident","Sahro lyuksi","Zamonaviy lyuks","Vip burchak"]
+};
+
+const AMENITIES_LIST = ["Wi-Fi","Konditsioner","Televizor","Mini-muzlatgich","Soch quritgich","Seyf","Choy to‘plami","Balkon"];
+
+function makeRooms() {
+  const rooms = [];
+  let id = 1;
+  REGIONS.forEach((reg, ri) => {
+    CATS.forEach((cat, ci) => {
+      const basePrice = [150000, 280000, 420000, 550000, 900000][ci];
+      const price = basePrice + Math.floor(seeded(id * 7) * 120000);
+      const capacity = cat === "Oilaviy" ? 4 + Math.floor(seeded(id)*2) : cat === "Lyuks" ? 2 + Math.floor(seeded(id)*2) : 1 + Math.floor(seeded(id)*2);
+      const m2 = [18, 24, 32, 42, 55][ci] + Math.floor(seeded(id*3)*8);
+      const rating = +(4.2 + seeded(id*11)*0.8).toFixed(1);
+      const nameBase = ROOM_NAMES[cat][Math.floor(seeded(id*5)*ROOM_NAMES[cat].length)];
+      const name = nameBase + " · " + reg.split(" ")[0];
+      const imgs = [];
+      for (let i=0;i<8;i++) {
+        imgs.push(PHOTO_POOL[(id + i*3) % PHOTO_POOL.length]);
+      }
+      const sampleReviews = [
+        {name: ["Aziza","Мария","Tom"][id%3], stars:5, text:["Juda toza va qulay.","Очень чисто и уютно.","Very clean and cozy."][id%3]},
+        {name: ["Jasur","Игорь","Emma"][id%3], stars:4, text:["Joylashuvi yaxshi, nonushta mazali.","Удобное расположение.","Great location."]},
+        {name: ["Nilufar","Ольга","Chris"][id%3], stars:5, text:["Yana kelamiz!","Обязательно вернёмся!","Will come again!"]}
+      ];
+      rooms.push({
+        id, name, region: reg, category: cat, capacity, m2, price, rating,
+        images: imgs, captions: CAPTIONS.slice(),
+        amenities: AMENITIES_LIST.slice(0, 4 + Math.floor(seeded(id)*4)),
+        desc: {
+          uz: `${reg}dagi ${cat.toLowerCase()} xona. ${m2} m², ${capacity} kishilik. Toza, yorug‘ va qulay.`,
+          ru: `${cat} номер в регионе ${reg}. ${m2} м², до ${capacity} гостей. Чисто и уютно.`,
+          en: `${cat} room in ${reg}. ${m2} m², sleeps ${capacity}. Clean, bright and comfortable.`
+        },
+        sampleReviews
+      });
+      id++;
+    });
+  });
+  // pad to 36 if needed (8*5=40, we have 40 — take 36)
+  return rooms.slice(0, 36);
+}
+const ROOMS = makeRooms();
+
+const DESTINATIONS = [
+  {reg:"Toshkent", tags:["Minor masjidi","Chorsu","Teleminor"], note:{uz:"Poytaxtning yuragi — muzeylar va bog‘lar yaqinida.",ru:"Сердце столицы — рядом музеи и парки.",en:"Heart of the capital — museums and parks nearby."}, map:"Tashkent"},
+  {reg:"Samarqand", tags:["Registon","Shohi Zinda","Gur Emir"], note:{uz:"Ipak yo‘li durdonasi. Tarixiy markazga yaqin.",ru:"Жемчужина Шёлкового пути.",en:"Pearl of the Silk Road."}, map:"Samarkand"},
+  {reg:"Buxoro", tags:["Ark","Lyabi Hovuz","Kalon"], note:{uz:"Qadimiy shahar muhiti, piyoda sayr uchun ideal.",ru:"Древний город, идеален для прогулок.",en:"Ancient city, perfect for walking."}, map:"Bukhara"},
+  {reg:"Xorazm", tags:["Ichan-qal’a","Toshhovli","Kalta Minor"], note:{uz:"Xiva — ochiq osmon ostidagi muzey.",ru:"Хива — музей под открытым небом.",en:"Khiva — an open-air museum."}, map:"Khiva"},
+  {reg:"Farg‘ona vodiysi", tags:["Qo‘qon","Marg‘ilon","Rishton"], note:{uz:"Hunarmandchilik va bog‘lar diyori.",ru:"Край ремёсел и садов.",en:"Land of crafts and gardens."}, map:"Fergana"},
+  {reg:"Navoiy", tags:["Sarmishsoy","Nurata","Aydarko‘l"], note:{uz:"Sahro va tog‘ manzaralari.",ru:"Пустыня и горные пейзажи.",en:"Desert and mountain views."}, map:"Navoi"},
+  {reg:"Qashqadaryo", tags:["Shahrisabz","Oqsaroy","Dorut Tilovat"], note:{uz:"Amir Temur yurti.",ru:"Родина Амира Темура.",en:"Homeland of Amir Temur."}, map:"Shakhrisabz"},
+  {reg:"Surxondaryo", tags:["Termiz","Fayoztepa","Kampirtepa"], note:{uz:"Qadimiy Termiz va Amudaryo sohillari.",ru:"Древний Термез и берега Амударьи.",en:"Ancient Termez and Amu Darya."}, map:"Termez"}
+];
+
+const AMENITIES = [
+  {icon:"📶", title:["Tezkor Wi-Fi","Быстрый Wi-Fi","Fast Wi-Fi"], desc:["Barcha xonalarda bepul","Бесплатно во всех номерах","Free in all rooms"]},
+  {icon:"🍳", title:["Nonushta","Завтрак","Breakfast"], desc:["Milliy va yevropacha","Национальный и европейский","Local & European"]},
+  {icon:"❄️", title:["Konditsioner","Кондиционер","Air conditioning"], desc:["Har bir xonada","В каждом номере","In every room"]},
+  {icon:"🅿️", title:["Avtoturargoh","Парковка","Parking"], desc:["Bepul joy","Бесплатное место","Free space"]},
+  {icon:"🧺", title:["Kir yuvish","Стирка","Laundry"], desc:["Kuniga bir necha marta","Несколько раз в день","Several times a day"]},
+  {icon:"🚗", title:["Transfer","Трансфер","Transfer"], desc:["Aeroport / vokzal","Аэропорт / вокзал","Airport / station"]},
+  {icon:"🕐", title:["24/7 qabul","Круглосуточный приём","24/7 reception"], desc:["Har doim yordam","Всегда на связи","Always available"]},
+  {icon:"🍵", title:["Hovli va choyxona","Двор и чайхана","Courtyard & tea"], desc:["Dam olish zonasi","Зона отдыха","Relaxation area"]}
+];
+
+const EXTRA_SERVICES = [
+  {icon:"🗺️", title:["Gid va ekskursiya","Гид и экскурсии","Guide & tours"], desc:["Shaharga va diqqatga sazovor joylarga gid bilan sayohat","Экскурсии по городу с гидом","City tours with a local guide"]},
+  {icon:"👶", title:["Bolalar uchun","Для детей","For children"], desc:["Bolalar karavoti, o‘yinchoqlar, bolalar menyusi","Детская кроватка, игрушки, детское меню","Crib, toys, kids menu"]},
+  {icon:"💼", title:["Ish zonasi","Рабочая зона","Workspace"], desc:["Ish stoli, rozetkalar, tinch burchak","Рабочий стол, розетки, тихий уголок","Desk, power outlets, quiet corner"]},
+  {icon:"🧼", title:["Kunlik tozalash","Ежедневная уборка","Daily cleaning"], desc:["Xonani har kuni tozalash va sochiq almashtirish","Ежедневная уборка и смена полотенец","Daily room cleaning and towel change"]},
+  {icon:"🛵", title:["Yetkazib berish","Доставка еды","Food delivery"], desc:["Tashqi restoranlardan ovqat buyurtma qilish yordami","Помощь с заказом еды из ресторанов","Help ordering from nearby restaurants"]},
+  {icon:"👔", title:["Kir yuvish xizmati","Прачечная","Laundry service"], desc:["Shoshilinch kir yuvish va dazmollash","Срочная стирка и глажка","Express wash and ironing"]}
+];
+
+const FOOD_MENU = [
+  {meal:["Nonushta","Завтрак","Breakfast"], icon:"🥖", name:["Milliy nonushta","Национальный завтрак","National breakfast"], desc:["Non, qaymoq, asal, tuxum, choy yoki qahva, meva","Лепёшка, каймак, мёд, яйца, чай или кофе, фрукты","Bread, kaymak, honey, eggs, tea or coffee, fruit"], price:30000, tags:["Vegeterian mumkin","Можно вегетарианское","Vegetarian option"]},
+  {meal:["Nonushta","Завтрак","Breakfast"], icon:"🥞", name:["Yevropacha nonushta","Европейский завтрак","European breakfast"], desc:["Omlet yoki tuxum, pishloq, kolbasa, non, sharbat","Омлет или яйца, сыр, колбаса, хлеб, сок","Omelette or eggs, cheese, sausage, bread, juice"], price:35000, tags:["To‘yingan","Сытный","Filling"]},
+  {meal:["Tushlik","Обед","Lunch"], icon:"🥘", name:["Osh (palov)","Плов","Plov (pilaf)"], desc:["Klassik o‘zbek oshi — go‘sht, sabzi, no‘xat, ziravorlar","Классический узбекский плов — мясо, морковь, нут","Classic Uzbek plov with meat, carrot, chickpeas"], price:45000, tags:["Milliy","Национальное","National"]},
+  {meal:["Tushlik","Обед","Lunch"], icon:"🥟", name:["Manti","Манты","Manti"], desc:["Bug‘da pishirilgan go‘shtli manti, qatiq bilan","Манты на пару с мясом, с катыком","Steamed dumplings with meat, served with yogurt"], price:40000, tags:["Issiq","Горячее","Hot"]},
+  {meal:["Tushlik","Обед","Lunch"], icon:"🍲", name:["Lag‘mon","Лагман","Lagman"], desc:["Qo‘lda tortilgan lag‘mon, sabzavot va go‘shtli sous","Ручной лагман с овощами и мясом","Hand-pulled noodles with vegetables and meat"], price:42000, tags:["Issiq","Горячее","Hot"]},
+  {meal:["Kechki ovqat","Ужин","Dinner"], icon:"🍖", name:["Shashlik","Шашлык","Shashlik"], desc:["Cho‘chqa yoki qo‘y go‘shtidan shashlik, non va salat","Шашлык из баранины или говядины, лепёшка и салат","Lamb or beef skewers with bread and salad"], price:55000, tags:["Grill","Гриль","Grill"]},
+  {meal:["Kechki ovqat","Ужин","Dinner"], icon:"🥗", name:["Salat va somsa","Салат и самса","Salad & samsa"], desc:["Yangi salat, go‘shtli yoki qovoqli somsa","Свежий салат, самса с мясом или тыквой","Fresh salad, meat or pumpkin samsa"], price:28000, tags:["Yengil","Лёгкое","Light"]},
+  {meal:["Ichimlik","Напитки","Drinks"], icon:"🍵", name:["Ko‘k choy / Qora choy","Зелёный / чёрный чай","Green / black tea"], desc:["Cheksiz choy — mehmonxona an’anasi","Чай без ограничений — традиция гостеприимства","Unlimited tea — hospitality tradition"], price:0, tags:["Bepul","Бесплатно","Free"]},
+  {meal:["Ichimlik","Напитки","Drinks"], icon:"🥛", name:["Ayran / Sharbat","Айран / Сок","Ayran / Juice"], desc:["Sovuq ayran yoki mavsumiy meva sharbati","Холодный айран или сезонный сок","Cold ayran or seasonal fruit juice"], price:12000, tags:["Sovuq","Холодное","Cold"]}
+];
+
+/* ========= Favorites ========= */
+function getFavs() {
+  try { return JSON.parse(localStorage.getItem("baxt-favs") || "[]"); } catch(e){ return []; }
+}
+function setFavs(arr) {
+  try { localStorage.setItem("baxt-favs", JSON.stringify(arr)); } catch(e){}
+}
+function toggleFav(id) {
+  let f = getFavs();
+  if (f.includes(id)) f = f.filter(x => x !== id);
+  else f.push(id);
+  setFavs(f);
+  renderRooms();
+}
+
+/* ========= Reviews (local) ========= */
+function getReviews(roomId) {
+  try { return JSON.parse(localStorage.getItem("baxt-rev-" + roomId) || "[]"); } catch(e){ return []; }
+}
+function addReview(roomId, rev) {
+  const list = getReviews(roomId);
+  list.unshift(rev);
+  try { localStorage.setItem("baxt-rev-" + roomId, JSON.stringify(list.slice(0,20))); } catch(e){}
+}
+function escapeHtml(s) {
+  return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+}
+
+/* ========= Filters state ========= */
+let filterCat = "all";
+let filterReg = "all";
+let searchQ = "";
+let sortBy = "rec";
+let onlyFav = false;
+let currentRoom = null;
+let galIndex = 0;
+
+/* ========= Render rooms ========= */
+function formatPrice(n) {
+  return n.toLocaleString("uz-UZ") + " " + T("som");
+}
+
+function renderRooms() {
+  const grid = document.getElementById("roomsGrid");
+  const empty = document.getElementById("emptyState");
+  let list = ROOMS.slice();
+  if (filterCat !== "all") list = list.filter(r => r.category === filterCat);
+  if (filterReg !== "all") list = list.filter(r => r.region === filterReg);
+  if (onlyFav) {
+    const favs = getFavs();
+    list = list.filter(r => favs.includes(r.id));
+  }
+  if (searchQ) {
+    const q = searchQ.toLowerCase();
+    list = list.filter(r =>
+      r.name.toLowerCase().includes(q) ||
+      r.region.toLowerCase().includes(q) ||
+      r.category.toLowerCase().includes(q)
+    );
+  }
+  if (sortBy === "price-asc") list.sort((a,b) => a.price - b.price);
+  else if (sortBy === "price-desc") list.sort((a,b) => b.price - a.price);
+  else if (sortBy === "rating") list.sort((a,b) => b.rating - a.rating);
+  else list.sort((a,b) => b.rating - a.rating || a.price - b.price);
+
+  if (!list.length) {
+    grid.innerHTML = "";
+    empty.style.display = "block";
+    return;
+  }
+  empty.style.display = "none";
+  const favs = getFavs();
+  grid.innerHTML = list.map(r => `
+    <article class="room-card reveal visible" data-id="${r.id}">
+      <div class="room-img-wrap">
+        <img src="${r.images[0]}" alt="${escapeHtml(r.name)}" loading="lazy"
+          onerror="this.src='https://placehold.co/600x400/c0701f/ffffff?text=Baxt'">
+        <div class="room-rating">★ ${r.rating}</div>
+        <div class="room-photos-badge">8 ${T("photos")}</div>
+        <button class="fav-btn ${favs.includes(r.id)?"active":""}" data-fav="${r.id}" aria-label="Favorite">♥</button>
+      </div>
+      <div class="room-body">
+        <div class="room-name">${escapeHtml(r.name)}</div>
+        <div class="room-chips">
+          <span class="chip">${r.category}</span>
+          <span class="chip">${r.region}</span>
+          <span class="chip">${r.capacity} ${T("capacity")}</span>
+          <span class="chip">${r.m2} ${T("m2")}</span>
+        </div>
+        <div class="room-footer">
+          <div class="room-price">${formatPrice(r.price)} <span>${T("per_night")}</span></div>
+          <span class="room-more">Batafsil →</span>
+        </div>
+      </div>
+    </article>
+  `).join("");
+
+  grid.querySelectorAll(".room-card").forEach(card => {
+    card.addEventListener("click", e => {
+      if (e.target.closest(".fav-btn")) return;
+      openModal(+card.dataset.id);
+    });
+  });
+  grid.querySelectorAll(".fav-btn").forEach(btn => {
+    btn.addEventListener("click", e => {
+      e.stopPropagation();
+      toggleFav(+btn.dataset.fav);
+    });
+  });
+}
+
+/* ========= Modal ========= */
+function openModal(id) {
+  currentRoom = ROOMS.find(r => r.id === id);
+  if (!currentRoom) return;
+  galIndex = 0;
+  updateGallery();
+  document.getElementById("modalTitle").textContent = currentRoom.name;
+  document.getElementById("modalMeta").innerHTML = `
+    <span class="chip">${currentRoom.category}</span>
+    <span class="chip">${currentRoom.region}</span>
+    <span class="chip">${currentRoom.capacity} ${T("capacity")}</span>
+    <span class="chip">${currentRoom.m2} ${T("m2")}</span>
+    <span class="chip">★ ${currentRoom.rating}</span>
+  `;
+  const descKey = ["uz","ru","en"][lang];
+  document.getElementById("modalDesc").textContent = currentRoom.desc[descKey] || currentRoom.desc.uz;
+  document.getElementById("modalAmenities").innerHTML = currentRoom.amenities.map(a => `<span class="chip">${a}</span>`).join("");
+  document.getElementById("modalPrice").innerHTML = formatPrice(currentRoom.price) + ` <span>${T("per_night")}</span>`;
+  renderModalReviews();
+  document.getElementById("roomModal").classList.add("open");
+  document.body.style.overflow = "hidden";
+}
+function closeModal() {
+  document.getElementById("roomModal").classList.remove("open");
+  document.body.style.overflow = "";
+  currentRoom = null;
+}
+function updateGallery() {
+  if (!currentRoom) return;
+  const img = currentRoom.images[galIndex];
+  const main = document.getElementById("galleryMain");
+  main.src = img;
+  main.onerror = () => { main.src = "https://placehold.co/900x560/c0701f/ffffff?text=Baxt+mehmon+uyi"; };
+  const cap = currentRoom.captions[galIndex] || "";
+  const capT = CAPTIONS_I18N[cap] ? CAPTIONS_I18N[cap][lang] : cap;
+  document.getElementById("galleryCaption").textContent = capT + " · " + (galIndex+1) + "/8";
+  const thumbs = document.getElementById("galleryThumbs");
+  thumbs.innerHTML = currentRoom.images.map((src,i) =>
+    `<img src="${src}" class="${i===galIndex?"active":""}" data-i="${i}" alt="" loading="lazy"
+      onerror="this.src='https://placehold.co/80x60/c0701f/fff?text=${i+1}'">`
+  ).join("");
+  thumbs.querySelectorAll("img").forEach(t => t.addEventListener("click", () => { galIndex = +t.dataset.i; updateGallery(); }));
+}
+function renderModalReviews() {
+  if (!currentRoom) return;
+  const local = getReviews(currentRoom.id);
+  const all = [...local, ...currentRoom.sampleReviews];
+  const avg = all.length ? (all.reduce((s,r)=>s+r.stars,0)/all.length).toFixed(1) : currentRoom.rating;
+  document.getElementById("modalAvgRating").textContent = `★ ${avg} (${all.length})`;
+  document.getElementById("modalReviews").innerHTML = all.slice(0,6).map(r => `
+    <div class="review">
+      <div class="review-head">
+        <span class="review-name">${escapeHtml(r.name)}</span>
+        <span class="review-stars">${"★".repeat(r.stars)}${"☆".repeat(5-r.stars)}</span>
+      </div>
+      <div class="review-text">${escapeHtml(r.text)}</div>
+    </div>
+  `).join("");
+}
+
+/* ========= Destinations ========= */
+function renderDestinations() {
+  const grid = document.getElementById("destGrid");
+  const noteKey = ["uz","ru","en"][lang];
+  grid.innerHTML = DESTINATIONS.map(d => `
+    <div class="dest-card reveal">
+      <div class="dest-name">${d.reg}</div>
+      <div class="dest-tags">${d.tags.map(t=>`<span class="chip">${t}</span>`).join("")}</div>
+      <p class="dest-note">${d.note[noteKey]}</p>
+      <div class="dest-actions">
+        <button class="btn btn-primary btn-sm dest-filter" data-reg="${d.reg}">${T("see_rooms")}</button>
+        <a class="btn btn-ghost btn-sm" target="_blank" rel="noopener"
+          href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(d.map + " Uzbekistan")}">${T("maps")}</a>
+      </div>
+    </div>
+  `).join("");
+  grid.querySelectorAll(".dest-filter").forEach(btn => {
+    btn.addEventListener("click", () => {
+      filterReg = btn.dataset.reg;
+      document.querySelectorAll("#regFilters .filter-btn").forEach(b => {
+        b.classList.toggle("active", b.dataset.reg === filterReg);
+      });
+      renderRooms();
+      document.getElementById("rooms").scrollIntoView({behavior:"smooth"});
+    });
+  });
+  // re-observe reveals
+  observeReveals();
+}
+
+/* ========= Amenities ========= */
+function renderAmenities() {
+  const grid = document.getElementById("amenGrid");
+  grid.innerHTML = AMENITIES.map(a => `
+    <div class="amen-card reveal">
+      <div class="amen-icon">${a.icon}</div>
+      <div class="amen-title">${a.title[lang]}</div>
+      <div class="amen-desc">${a.desc[lang]}</div>
+    </div>
+  `).join("");
+  const extra = document.getElementById("servicesExtra");
+  if (extra) {
+    extra.innerHTML = EXTRA_SERVICES.map(s => `
+      <div class="service-row">
+        <div class="s-icon">${s.icon}</div>
+        <div>
+          <h4>${s.title[lang]}</h4>
+          <p>${s.desc[lang]}</p>
+        </div>
+      </div>
+    `).join("");
+  }
+}
+
+function renderFood() {
+  const grid = document.getElementById("foodGrid");
+  if (!grid) return;
+  grid.innerHTML = FOOD_MENU.map(f => `
+    <article class="food-card reveal">
+      <div class="food-img">${f.icon}</div>
+      <div class="food-body">
+        <div class="food-meal">${f.meal[lang]}</div>
+        <div class="food-name">${f.name[lang]}</div>
+        <p class="food-desc">${f.desc[lang]}</p>
+        <div class="food-meta">
+          <span class="chip">${f.tags[lang] || f.tags[0]}</span>
+          <span class="food-price">${f.price === 0 ? (lang===1?"Бесплатно":lang===2?"Free":"Bepul") : formatPrice(f.price)}</span>
+        </div>
+      </div>
+    </article>
+  `).join("");
+}
+
+/* ========= Booking ========= */
+function setupBookingDefaults() {
+  const inEl = document.getElementById("bookIn");
+  const outEl = document.getElementById("bookOut");
+  const tomorrow = new Date();
+  tomorrow.setDate(tomorrow.getDate() + 1);
+  const plus3 = new Date();
+  plus3.setDate(plus3.getDate() + 4);
+  inEl.value = tomorrow.toISOString().slice(0,10);
+  outEl.value = plus3.toISOString().slice(0,10);
+  const sel = document.getElementById("bookRoom");
+  sel.innerHTML = ROOMS.map(r => `<option value="${r.id}">${r.name} — ${formatPrice(r.price)}</option>`).join("");
+}
+function nightsBetween(a, b) {
+  const d1 = new Date(a), d2 = new Date(b);
+  const diff = Math.round((d2 - d1) / 86400000);
+  return diff > 0 ? diff : 0;
+}
+function updateSummary() {
+  const roomId = +document.getElementById("bookRoom").value;
+  const room = ROOMS.find(r => r.id === roomId) || ROOMS[0];
+  const nights = nightsBetween(document.getElementById("bookIn").value, document.getElementById("bookOut").value);
+  const guests = Math.max(1, +document.getElementById("bookGuests").value || 1);
+  const bf = document.getElementById("bookBreakfast").checked;
+  const bfCost = bf ? 30000 * guests * nights : 0;
+  const total = room.price * nights + bfCost;
+  document.getElementById("sumRoom").textContent = room ? room.name : "—";
+  document.getElementById("sumNights").textContent = nights;
+  document.getElementById("sumBreakfast").textContent = bf ? formatPrice(bfCost) : "—";
+  document.getElementById("sumTotal").textContent = formatPrice(total);
+}
+function selectRoomForBooking(id) {
+  document.getElementById("bookRoom").value = id;
+  updateSummary();
+  document.getElementById("booking").scrollIntoView({behavior:"smooth"});
+}
+
+/* ========= Stars / counters ========= */
+function createStars() {
+  const box = document.getElementById("stars");
+  if (!box) return;
+  box.innerHTML = "";
+  for (let i = 0; i < 70; i++) {
+    const s = document.createElement("div");
+    s.className = "star" + (Math.random() > 0.82 ? " big" : "");
+    s.style.left = Math.random() * 100 + "%";
+    s.style.top = Math.random() * 100 + "%";
+    s.style.width = (s.classList.contains("big") ? 3 : 1 + Math.random() * 1.5) + "px";
+    s.style.height = s.style.width;
+    s.style.animationDelay = (Math.random() * 5) + "s";
+    s.style.animationDuration = (2.5 + Math.random() * 4) + "s";
+    box.appendChild(s);
+  }
+  const rays = document.getElementById("heroRays");
+  if (rays) {
+    rays.innerHTML = "";
+    for (let i = 0; i < 12; i++) {
+      const r = document.createElement("span");
+      r.style.transform = `rotate(${i * 30}deg)`;
+      r.style.animationDelay = (i * 0.35) + "s";
+      rays.appendChild(r);
+    }
+  }
+}
+function animateCounters() {
+  document.querySelectorAll(".stat-num").forEach(el => {
+    const target = parseFloat(el.dataset.count);
+    const dec = el.dataset.decimal ? +el.dataset.decimal : 0;
+    const dur = 1600;
+    const start = performance.now();
+    function tick(now) {
+      const p = Math.min(1, (now - start) / dur);
+      const ease = 1 - Math.pow(1 - p, 3);
+      const val = target * ease;
+      el.textContent = dec ? val.toFixed(dec) : Math.floor(val).toLocaleString();
+      if (p < 1) requestAnimationFrame(tick);
+      else el.textContent = dec ? target.toFixed(dec) : target.toLocaleString();
+    }
+    requestAnimationFrame(tick);
+  });
+}
+
+/* ========= Testimonials ========= */
+let tIndex = 0;
+let tTimer;
+function showTestimonial(i) {
+  tIndex = i;
+  document.querySelectorAll(".t-slide").forEach((s,idx) => s.classList.toggle("active", idx === i));
+  document.querySelectorAll(".t-dot").forEach((d,idx) => d.classList.toggle("active", idx === i));
+}
+function startTSlider() {
+  clearInterval(tTimer);
+  tTimer = setInterval(() => showTestimonial((tIndex + 1) % 3), 5000);
+}
+
+/* ========= Reveal ========= */
+function observeReveals() {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add("visible"); });
+  }, {threshold: 0.12});
+  document.querySelectorAll(".reveal:not(.visible)").forEach(el => io.observe(el));
+}
+
+/* ========= Init ========= */
+document.addEventListener("DOMContentLoaded", () => {
+  // lang
+  try {
+    const saved = localStorage.getItem("baxt-lang");
+    if (saved === "ru") lang = 1;
+    else if (saved === "en") lang = 2;
+  } catch(e){}
+
+  createStars();
+  setupBookingDefaults();
+  applyI18n();
+  renderAmenities();
+  renderFood();
+  observeReveals();
+  animateCounters();
+  startTSlider();
+
+  // theme
+  document.getElementById("themeBtn").addEventListener("click", () => {
+    const cur = document.documentElement.getAttribute("data-theme") || "light";
+    setTheme(cur === "dark" ? "light" : "dark");
+  });
+
+  // lang menu
+  const langBtn = document.getElementById("langBtn");
+  const langMenu = document.getElementById("langMenu");
+  langBtn.addEventListener("click", e => {
+    e.stopPropagation();
+    langMenu.classList.toggle("open");
+  });
+  langMenu.querySelectorAll("button").forEach(b => {
+    b.addEventListener("click", () => {
+      lang = b.dataset.lang === "ru" ? 1 : b.dataset.lang === "en" ? 2 : 0;
+      try { localStorage.setItem("baxt-lang", ["uz","ru","en"][lang]); } catch(e){}
+      langMenu.classList.remove("open");
+      applyI18n();
+      renderAmenities();
+      renderFood();
+    });
+  });
+  document.addEventListener("click", () => langMenu.classList.remove("open"));
+
+  // burger
+  const burger = document.getElementById("burger");
+  const mobileNav = document.getElementById("mobileNav");
+  burger.addEventListener("click", () => mobileNav.classList.toggle("open"));
+  mobileNav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => mobileNav.classList.remove("open")));
+
+  // header scroll
+  const header = document.getElementById("header");
+  window.addEventListener("scroll", () => {
+    header.classList.toggle("scrolled", window.scrollY > 40);
+  }, {passive:true});
+
+  // filters
+  document.querySelectorAll("#catFilters .filter-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("#catFilters .filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      filterCat = btn.dataset.cat;
+      renderRooms();
+    });
+  });
+  document.querySelectorAll("#regFilters .filter-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("#regFilters .filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      filterReg = btn.dataset.reg;
+      renderRooms();
+    });
+  });
+  document.getElementById("roomSearch").addEventListener("input", e => {
+    searchQ = e.target.value.trim();
+    renderRooms();
+  });
+  document.getElementById("sortSelect").addEventListener("change", e => {
+    sortBy = e.target.value;
+    renderRooms();
+  });
+  document.getElementById("favToggle").addEventListener("click", function() {
+    onlyFav = !onlyFav;
+    this.classList.toggle("active", onlyFav);
+    renderRooms();
+  });
+
+  // modal
+  document.getElementById("modalClose").addEventListener("click", closeModal);
+  document.getElementById("roomModal").addEventListener("click", e => {
+    if (e.target === document.getElementById("roomModal")) closeModal();
+  });
+  document.getElementById("galPrev").addEventListener("click", () => {
+    if (!currentRoom) return;
+    galIndex = (galIndex - 1 + 8) % 8;
+    updateGallery();
+  });
+  document.getElementById("galNext").addEventListener("click", () => {
+    if (!currentRoom) return;
+    galIndex = (galIndex + 1) % 8;
+    updateGallery();
+  });
+  document.addEventListener("keydown", e => {
+    if (!document.getElementById("roomModal").classList.contains("open")) return;
+    if (e.key === "Escape") closeModal();
+    if (e.key === "ArrowLeft") { galIndex = (galIndex - 1 + 8) % 8; updateGallery(); }
+    if (e.key === "ArrowRight") { galIndex = (galIndex + 1) % 8; updateGallery(); }
+  });
+  document.getElementById("modalBookBtn").addEventListener("click", () => {
+    if (currentRoom) {
+      selectRoomForBooking(currentRoom.id);
+      closeModal();
+    }
+  });
+
+  // review form
+  document.getElementById("reviewForm").addEventListener("submit", e => {
+    e.preventDefault();
+    if (!currentRoom) return;
+    const name = document.getElementById("revName").value.trim();
+    const stars = +document.getElementById("revStars").value;
+    const text = document.getElementById("revText").value.trim();
+    if (!name || !text) return;
+    addReview(currentRoom.id, {name, stars, text});
+    document.getElementById("revName").value = "";
+    document.getElementById("revText").value = "";
+    renderModalReviews();
+  });
+
+  // booking form
+  ["bookIn","bookOut","bookRoom","bookGuests","bookBreakfast"].forEach(id => {
+    document.getElementById(id).addEventListener("input", updateSummary);
+    document.getElementById(id).addEventListener("change", updateSummary);
+  });
+  updateSummary();
+  document.getElementById("bookForm").addEventListener("submit", e => {
+    e.preventDefault();
+    const inD = document.getElementById("bookIn").value;
+    const outD = document.getElementById("bookOut").value;
+    if (nightsBetween(inD, outD) < 1) {
+      alert(lang===1 ? "Дата выезда должна быть позже заезда." : lang===2 ? "Check-out must be after check-in." : "Ketish sanasi kelishdan keyin bo‘lishi kerak.");
+      return;
+    }
+    const name = document.getElementById("bookName").value.trim();
+    const phone = document.getElementById("bookPhone").value.trim();
+    const room = ROOMS.find(r => r.id === +document.getElementById("bookRoom").value);
+    const guests = document.getElementById("bookGuests").value;
+    const bf = document.getElementById("bookBreakfast").checked ? "ha" : "yo‘q";
+    const total = document.getElementById("sumTotal").textContent;
+    const text = encodeURIComponent(
+      `Baxt mehmon uyi — bron so‘rovi\nIsm: ${name}\nTel: ${phone}\nXona: ${room?.name}\nKelish: ${inD}\nKetish: ${outD}\nMehmonlar: ${guests}\nNonushta: ${bf}\nJami: ${total}`
+    );
+    window.open(`https://t.me/share/url?url=${encodeURIComponent("https://baxt-mehmon.uz")}&text=${text}`, "_blank");
+  });
+
+  // testimonials dots
+  document.querySelectorAll(".t-dot").forEach(d => {
+    d.addEventListener("click", () => {
+      showTestimonial(+d.dataset.i);
+      startTSlider();
+    });
+  });
+});
+</script>
+</body>
+</html>
